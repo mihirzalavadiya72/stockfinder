@@ -1,0 +1,12 @@
+:root {
+  --bg: #0e1117;
+  --card: #1a1a1a;
+  --green: #00ff88;
+  --red: #ff4b4b;
+}
+
+
+body {
+  background-color: var(--bg);
+  color: white;
+}
